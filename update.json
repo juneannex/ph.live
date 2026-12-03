@@ -1,8 +1,9 @@
 {
-  "versionCode": 52,
-  "versionName": "2.2.26",
+  "versionCode": 53,
+  "versionName": "2.2.27",
   "downloadUrl": "https://github.com/juneannex/ph.live/releases/download/ph.live/ph.live.apk",
   "releaseNotes": [
+    "Updated the launcher icon to the Ph.Live logo.",
     "Adds Player behavior settings to the Android TV layout.",
     "Fixes the TV installer handoff and keeps the app open while Android installs the update."
   ],
