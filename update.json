@@ -1,11 +1,11 @@
 {
-  "versionCode": 54,
-  "versionName": "2.2.28",
+  "versionCode": 56,
+  "versionName": "2.2.30",
   "downloadUrl": "https://github.com/juneannex/ph.live/releases/download/ph.live/ph.live.apk",
   "releaseNotes": [
-    "Replaced the launcher icon with the supplied Ph.Live logo.",
-    "Adds Player behavior settings to the Android TV layout.",
-    "Fixes the TV installer handoff and keeps the app open while Android installs the update."
+    "Adds a teal payment return screen inside Ph.Live.",
+    "Shows success only after Supabase confirms Premium access; unconfirmed or cancelled checkout offers a status check and a return to plans.",
+    "Keeps payment verification server-side and uses BayadGate for checkout messaging."
   ],
   "minSdk": 23
 }
