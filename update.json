@@ -1,11 +1,13 @@
 {
-  "versionCode": 56,
-  "versionName": "2.2.30",
+  "versionCode": 57,
+  "versionName": "2.2.31",
   "downloadUrl": "https://github.com/juneannex/ph.live/releases/download/ph.live/ph.live.apk",
   "releaseNotes": [
-    "Adds a teal payment return screen inside Ph.Live.",
-    "Shows success only after Supabase confirms Premium access; unconfirmed or cancelled checkout offers a status check and a return to plans.",
-    "Keeps payment verification server-side and uses BayadGate for checkout messaging."
+    "Fix login issues and reported bugs",
+    "Arranged Settings line-up.",
+    "Restores Support page.",
+    "Reorders Settings and moves the phone or head unit layout control into Player behavior."
   ],
   "minSdk": 23
 }
+
